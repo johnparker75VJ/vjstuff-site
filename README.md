@@ -13,5 +13,6 @@ After publishing, the privacy URLs are:
 - `/privacy/my-marathon.html`
 - `/privacy/how-many-sleeps.html`
 - `/privacy/ourworship.html`
+- `/privacy/key-segue.html`
 
 Before store submission, check each policy against the exact production build and update the Google Play Data Safety / Apple App Privacy declarations to match.
