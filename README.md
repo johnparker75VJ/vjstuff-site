@@ -3,7 +3,7 @@
 Business/developer: VJstuff
 Support/privacy email: VJstuff@yahoo.com
 
-Apps: My Hybrid, My Marathon, How Many Sleeps Til I Retire, OurWorship.
+Apps: My Hybrid, My Marathon, How Many Sleeps Til I Retire, OurWorship, Key Segue.
 
 ## GitHub Pages
 Create a GitHub repository (for example `vjstuff-site`), upload the contents of this folder, then open Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
